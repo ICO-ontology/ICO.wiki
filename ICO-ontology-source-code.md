@@ -1,5 +1,3 @@
-## ICO codes
-
 - [ico.owl](https://github.com/ICO-ontology/ICO/blob/master/ico.owl) - ICO release file
 
 - [Makefile](https://github.com/ICO-ontology/ICO/blob/master/Makefile) - shell commands, current contains two actions:
